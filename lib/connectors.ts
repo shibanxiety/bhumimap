@@ -7,10 +7,11 @@ type Adapter={code:string,approved:Partial<Record<Key,Probe>>}
 export const registry:Adapter[]=sources.map(({code})=>({code,approved:{}}))
 const keys:Key[]=['Plot map',...services]
 export async function recheck(){
- const base=process.env.SUPABASE_URL,token=process.env.SUPABASE_SERVICE_ROLE_KEY
- if(!base||!token||!/^https:\/\/[a-z0-9]+\.supabase\.co$/.test(base))return {database:false,checked:0,connected:0}
+ const base=process.env.SUPABASE_URL,token=process.env.SUPABASE_SECRET_KEY
+ if(!base||!token?.startsWith('sb_secret_')||!/^https:\/\/[a-z0-9]+\.supabase\.co$/.test(base))return {database:false,checked:0,connected:0}
  const endpoint=base+'/rest/v1/bhumi_connections'
- const headers={apikey:token,Authorization:'Bearer '+token,'Content-Type':'application/json'}
+ // Modern Supabase secret keys are API keys, not JWT bearer tokens.
+ const headers={apikey:token,'Content-Type':'application/json'}
  const disabled=await fetch(endpoint+'?enabled=eq.true',{method:'PATCH',headers,body:JSON.stringify({enabled:false}),signal:AbortSignal.timeout(5000)})
  if(!disabled.ok)throw Error('Unable to disable connections')
  let checked=0,connected=0
