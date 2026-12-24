@@ -1,0 +1,199 @@
+{
+  "source": "Survey of India / National Water Data Portal",
+  "license": "Other (Open)",
+  "licenseUrl": "https://nwdp.nwic.gov.in/footer/copyrightPolicy",
+  "source_release": "2025-05-01",
+  "downloaded": "2026-12-24",
+  "stateSourceUrl": "https://nwdp.nwic.gov.in/dataset/state-boundary/resource/f039e721-132c-4a24-9e5e-07af03064b4d",
+  "districtSourceUrl": "https://nwdp.nwic.gov.in/dataset/district-boundary/resource/8d9aa2e9-9806-4f26-a4ac-48ba21e9b96d",
+  "stateSourceSha256": "a932ea29e7afd0fea1e1068f3beeeadb760e6b2baae9783f5822bbefd4224ebd",
+  "districtSourceSha256": "44c734cc72139f2447dcebfe2791cac862dc5ba265e158912d797cf3410d5c37",
+  "processing": "State display simplified 200 m; district display simplified 100 m, from EPSG:7755 before EPSG:4326 reprojection and 3-decimal coordinate rounding. Not legal boundary or cadastral evidence. Source codes preserved; LK maps to app code LA.",
+  "states": {
+    "code": "states",
+    "count": 36,
+    "sha256": "3cfe92ad5642c8fb607e882197fe3be49019253f841a8a6a20234109f38aa922"
+  },
+  "districts": [
+    {
+      "code": "AN",
+      "count": 3,
+      "sha256": "9eaaa86b78d3a51fc74fdd14d4c0eb69214f7184458113356b306c8cccb3b6e8"
+    },
+    {
+      "code": "AP",
+      "count": 13,
+      "sha256": "5d600b9bfdfb2624b5ba6698fc44f678dfb411b978baab095793a8ea7589b5d2"
+    },
+    {
+      "code": "AR",
+      "count": 25,
+      "sha256": "04ca63b63730204bc7a843c7404b5e25415d5a2c1eee8600b392367736fb3d73"
+    },
+    {
+      "code": "AS",
+      "count": 33,
+      "sha256": "ff1b6d29e89909139dfba41921e9a3905eb37542c112315299913a9de60fc20d"
+    },
+    {
+      "code": "BR",
+      "count": 38,
+      "sha256": "d36e2b71858eec9c23644d574e3074a0a02de04ce60b7ad9683c8ff25c5c4920"
+    },
+    {
+      "code": "CG",
+      "count": 28,
+      "sha256": "edcf1e39b23aa8e59796e3f7faf3feac4791b3ca5f2fd8cbddca19f7d5ad1ed9"
+    },
+    {
+      "code": "CH",
+      "count": 1,
+      "sha256": "a51906baabe0e354cc66750bde10ef3d0fb72d1ca0d5494ba5bb22bdf5c49a32"
+    },
+    {
+      "code": "DH",
+      "count": 3,
+      "sha256": "1d5ff33a8f672069ca1cba4ce50f41fa0c6b51f017272a025466cdb1f5bfaf72"
+    },
+    {
+      "code": "DL",
+      "count": 11,
+      "sha256": "82ebbc840eb80dababd733a86a14dad1576c022fd2ae631c465af265160d1e3f"
+    },
+    {
+      "code": "GA",
+      "count": 2,
+      "sha256": "c25e7e7ff94ddb7a6a4d13b2bd732172f4f375d067d4e09dad28a38baa14ada3"
+    },
+    {
+      "code": "GJ",
+      "count": 33,
+      "sha256": "cbbc379943ee3cc51c4b9d7b92fb16a334d0d4ba5db4f66d55e2f8913160e31c"
+    },
+    {
+      "code": "HP",
+      "count": 12,
+      "sha256": "1183623ef2b1901cbbd516f939fc4802413f23201d985aae2feb598a4390f8c4"
+    },
+    {
+      "code": "HR",
+      "count": 22,
+      "sha256": "db007a40ef25453ff98452bdfb61fa8696500b288d55c8002406c41107817fb9"
+    },
+    {
+      "code": "JH",
+      "count": 24,
+      "sha256": "3a0334bb0c349d96608efebb5b8b4645194e6b728a0dff36ba765d7aa8200ee7"
+    },
+    {
+      "code": "JK",
+      "count": 22,
+      "sha256": "ffe058a37aace139bf9801ca4ee96eaea2e81811448d4806534ecd0f87225623"
+    },
+    {
+      "code": "KA",
+      "count": 30,
+      "sha256": "d1412dab60dbcf5ee56a8744aae44adcb97d741aa0d4ccf4022d8b91a0ce573b"
+    },
+    {
+      "code": "KL",
+      "count": 14,
+      "sha256": "72983e4a123c3275e0d27d8f779ca6d48f24aea6a165798353e38fbc9d4057cf"
+    },
+    {
+      "code": "LD",
+      "count": 1,
+      "sha256": "2ceca588c0ddba9b7d265da681991cc7e2e13bb1dc5897ca00252ad31b732a20"
+    },
+    {
+      "code": "LK",
+      "count": 2,
+      "sha256": "4bd24ec4f3114c8ab1152401603deb811edbb2531f2e8315891846cdfbdb92ce"
+    },
+    {
+      "code": "MH",
+      "count": 36,
+      "sha256": "59d938e7aa10f6bea4ccff9f945e0f97a23f2ef7c78ca7e277c713f8d64cab1d"
+    },
+    {
+      "code": "ML",
+      "count": 11,
+      "sha256": "34eba3978eff1b1a0ee03f58edf9f914b261420196661e702596a19d46f79a4e"
+    },
+    {
+      "code": "MN",
+      "count": 16,
+      "sha256": "7490a4897e699b17a0daf557b67807ab345dec3b1a5f721eaefc7faa302ef935"
+    },
+    {
+      "code": "MP",
+      "count": 52,
+      "sha256": "b36bcaa544fa18c45e798b8956e487f6947906dd44350f9314f9f17c18497945"
+    },
+    {
+      "code": "MZ",
+      "count": 8,
+      "sha256": "4ef459701c3711bc5be111983d0327203862d41870d745ef7c90d32f19b6e08a"
+    },
+    {
+      "code": "NL",
+      "count": 11,
+      "sha256": "559fc6b2a735998d5f68c178ede565a03bd8fa82e4104ce1658e4ed19bbe8900"
+    },
+    {
+      "code": "OD",
+      "count": 30,
+      "sha256": "197c37c1fc5989b5049fa305f12e21a67aa26fcf48367406cda358a18ea1cabb"
+    },
+    {
+      "code": "PB",
+      "count": 22,
+      "sha256": "50a0200921a3d9eaa9282842c0aafdca9bdd13eb75052ce0e40771872e7a52b9"
+    },
+    {
+      "code": "PY",
+      "count": 4,
+      "sha256": "13df038e8a6fbd9fbc28483f3504b9cb609400a0c21e24d515c399c0ba45f74e"
+    },
+    {
+      "code": "RJ",
+      "count": 33,
+      "sha256": "bd276dfa20e19572519a95eb796747d8312e6f17a2362d8687689ae311cbb93e"
+    },
+    {
+      "code": "SK",
+      "count": 4,
+      "sha256": "faf8d696a62a8660ee2fe64e0b9d4127a7c6ba66283b161b40bee2016cc3fc36"
+    },
+    {
+      "code": "TN",
+      "count": 37,
+      "sha256": "3f6f82f0e6b9730cc137dd6f73956730fcec9b417e67e6d144622b7b0b98bf1d"
+    },
+    {
+      "code": "TR",
+      "count": 8,
+      "sha256": "d854b534e266953e65704c01f95ba0fa4edba284551a51320f0897301c578501"
+    },
+    {
+      "code": "TS",
+      "count": 33,
+      "sha256": "36fb56d87ef6e99a8bc6fb9f8b78d8bc693784db60efcd596af17ed39bda466d"
+    },
+    {
+      "code": "UK",
+      "count": 13,
+      "sha256": "8d21382ede23e590cafa112ffcf926723b63c6c50bcb968d13dc53fa0d2b19b6"
+    },
+    {
+      "code": "UP",
+      "count": 75,
+      "sha256": "77398368c52a520610c57474b58cfea848a58b4f9f943f0731453e924bd3b616"
+    },
+    {
+      "code": "WB",
+      "count": 23,
+      "sha256": "12f6c552527383cb0afc1fff9d2e7851202424d43868896fbd829ef85b484bb2"
+    }
+  ]
+}

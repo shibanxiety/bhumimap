@@ -17,3 +17,8 @@ Sources: [NIC BhuNaksha](https://bhunaksha.nic.in/bhunaksha/implementationstatus
 
 ## West Bengal open-data pilot
 The map uses 41,188 village features from the National Water Data Portal / Survey of India, May 2025 release, downloaded and hashed on 24 December 2026. District files are gzip-compressed and integrity checked against `lib/wb-manifest.json`. `scripts/prepare_wb.py` recreates the derived navigation-only layers from the exact archived source. The 25 m simplification and four-decimal coordinate rounding are **not** legal or surveyed property boundaries. No owner details are loaded. The UI guides users to official portals rather than submitting requests. The local document viewer creates temporary browser object URLs only and does not upload files. API Setu candidates are listed separately, never as connected services.
+
+## India-wide higher-detail map
+National state/UT and district navigation uses the open NWDP / Survey of India data. All source and derived hashes are tracked in `lib/admin-manifest.json`. EOxCloudless 2025 provides an explicitly licensed non-commercial Copernicus Sentinel-2 background (~10 m native; overzoom does not create more detail), with NASA GIBS as an overview alternative. See `docs/map-source-audit.md` for reuse and parcel dataset prospects. Official boundaries, village layers and imagery are separate from live land-record access.
+
+Street mode uses OpenFreeMap/OpenStreetMap for non-authoritative navigation only, with the owner’s explicit approval. Survey of India state/district boundaries remain separate; competing community administrative boundaries and country/state labels are excluded. Satellite mode uses EOxCloudless 2025 (~10m native); NASA overview is an alternative.

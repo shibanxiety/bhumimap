@@ -3,7 +3,7 @@ export const messages={
  unavailable:'Not available yet. No approved, verified connection for this service.',
  down:'The official service did not respond. Please try again later.',
  missing:'Plot not found. Check the village and plot number.',
- tiles:'Satellite imagery could not load. Retry or choose a region from the list.',
+ tiles:'Map layer could not load. Retry or choose a region from the list.',
  empty:'No public plot map source was verified for this region.'
 }
 export type Evidence={permission_url:string,proof_url:string,verified_at:string,source_url:string,matched:boolean,enabled:boolean}
