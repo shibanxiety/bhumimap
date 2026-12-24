@@ -1,0 +1,155 @@
+{
+  "state": "WB",
+  "source": "National Water Data Portal · Survey of India village boundaries",
+  "sourceUrl": "https://nwdp.nwic.gov.in/dataset/village-boundary/resource/1a8e4af1-42ad-4403-b116-3e8e6f357a88",
+  "downloadUrl": "https://nwdp.nwic.gov.in/dataset/9bad17f2-9d88-428d-98ad-831ef01ae2e4/resource/1a8e4af1-42ad-4403-b116-3e8e6f357a88/download/vb_soi_wb_geojson.zip",
+  "license": "Other (Open)",
+  "licenseUrl": "https://nwdp.nwic.gov.in/footer/copyrightPolicy",
+  "published": "2025-05-02",
+  "downloaded": "2026-12-24",
+  "sourceSha256": "056cdab6c388186ce185ae25cf66ffec172afced6eb415cb0840e2b41fff1022",
+  "geometry": "Navigation-only village features; 25 m simplification in EPSG:7755 and coordinates rounded to 4 decimal places after reprojection to EPSG:4326; not cadastral parcels or legal boundaries.",
+  "count": 41188,
+  "districts": [
+    {
+      "code": "303",
+      "name": "24 Paraganas North",
+      "count": 1640,
+      "sha256": "5f995387169a3bbda04dd57c179dfb132321bdaa01d8e63bb61e4772c06a4b10"
+    },
+    {
+      "code": "304",
+      "name": "24 Paraganas South",
+      "count": 2180,
+      "sha256": "d4cbeb24fcca5e0fb67169fc74368c5fe2b0fcd11f6eadeee44713e2e9663e85"
+    },
+    {
+      "code": "664",
+      "name": "Alipurduar",
+      "count": 348,
+      "sha256": "f9c957ad8d716209eee7d9d0143cee22462d9198526d84e06e5f5030e9b0eeb5"
+    },
+    {
+      "code": "305",
+      "name": "Bankura",
+      "count": 3835,
+      "sha256": "e937ca3970bc66f6a729b2e68b690a8b3cc0a98d1edfc0f877a86ff70b9cbdd7"
+    },
+    {
+      "code": "307",
+      "name": "Birbhum",
+      "count": 2476,
+      "sha256": "df533c2792ce64c5b384ac7a3ef71e29ed9f0e20a885506eea720df108409bda"
+    },
+    {
+      "code": "308",
+      "name": "Coochbehar",
+      "count": 1232,
+      "sha256": "3a051834996e10d6973d5bc2ec6d986637b563a6241b71abdf8cc887430c1e31"
+    },
+    {
+      "code": "309",
+      "name": "Darjeeling",
+      "count": 588,
+      "sha256": "09e5f930bf50bd9f67b159ba2cd8b8a37795b9c2260886543c2849badc6b27d0"
+    },
+    {
+      "code": "310",
+      "name": "Dinajpur Dakshin",
+      "count": 1639,
+      "sha256": "be3fcd6c6050f893262d0418680d99fc9a68d787478a6a6957af5586080fee21"
+    },
+    {
+      "code": "311",
+      "name": "Dinajpur Uttar",
+      "count": 1503,
+      "sha256": "6dc8633653da1269a10260dcf115371207efb9511a61457136e491b7f7050637"
+    },
+    {
+      "code": "312",
+      "name": "Hooghly",
+      "count": 1944,
+      "sha256": "60e5b3a33976c184aa47dfacac75f61d0d69becc695e6e0115f83cb8a59a0483"
+    },
+    {
+      "code": "313",
+      "name": "Howrah",
+      "count": 790,
+      "sha256": "99ef911fb32d96146f93433b7ed897961c6afbdeea9938267406c49eca480eb2"
+    },
+    {
+      "code": "314",
+      "name": "Jalpaiguri",
+      "count": 426,
+      "sha256": "8e527e8135a899aa01c009e4afb453130b0d441152e6adb762cd6467051a1d9e"
+    },
+    {
+      "code": "703",
+      "name": "Jhargram",
+      "count": 2997,
+      "sha256": "2b405745ffa9fa3afcdd4102661355aa4d50e00bd463325915e9fb28f341bca0"
+    },
+    {
+      "code": "702",
+      "name": "Kalimpong",
+      "count": 129,
+      "sha256": "ccad55a178aa1e2f0643ccc40146c9228224a1c1242e75d27527749f10d7b832"
+    },
+    {
+      "code": "315",
+      "name": "Kolkata",
+      "count": 1,
+      "sha256": "dad44ad856d7a7fd5baa1df5dd0d7b9c333eb833ff0f61474ddf593e31bf72f2"
+    },
+    {
+      "code": "316",
+      "name": "Maldah",
+      "count": 1801,
+      "sha256": "4d54a4393aa508fc5a5a95243ed6cf2a40c56f667ad8165f9f2bb269fc967571"
+    },
+    {
+      "code": "317",
+      "name": "Medinipur East",
+      "count": 3030,
+      "sha256": "694d9b4b127fcebe20a8b50418adaa005a1124a156f104c85eda28cc5ddb1284"
+    },
+    {
+      "code": "318",
+      "name": "Medinipur West",
+      "count": 5717,
+      "sha256": "313d7f7e83e98fcb19ea750913e72b27fb99a49ecb199123d174fc65a9ec2267"
+    },
+    {
+      "code": "319",
+      "name": "Murshidabad",
+      "count": 2238,
+      "sha256": "89ce35bff4d45e79ba77fa1d4033ebdea76b662423c4730e20b8d8e1e925792a"
+    },
+    {
+      "code": "320",
+      "name": "Nadia",
+      "count": 1376,
+      "sha256": "aaa59208e7da4f13ec0ac8bf3febf6400770fc6306bcedb727486d495b62f4ef"
+    },
+    {
+      "code": "704",
+      "name": "Paschim Bardhaman",
+      "count": 410,
+      "sha256": "545d003c2e753455888cd1480b66025c659d3f7be7dcba200a550574b84ff826"
+    },
+    {
+      "code": "306",
+      "name": "Purba Bardhaman",
+      "count": 2191,
+      "sha256": "b146f99f27a04374c6ff9eae5f32e8269715967197e14881409ddb09e075d767"
+    },
+    {
+      "code": "321",
+      "name": "Purulia",
+      "count": 2697,
+      "sha256": "ec951fdb0af24b61c5c2ca930069c4457697a2b5d4b1e252f20666b3ce55eac7"
+    }
+  ],
+  "downloadVerifiedAt": "2026-12-24T11:34:33.926Z",
+  "verification": "HTTP 200; 48,667,770-byte ZIP opened; source feature count confirmed with GDAL; SHA-256 checked; 23 district archives passed integrity and id uniqueness tests. No live parcel or service response verified."
+}

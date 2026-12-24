@@ -1,0 +1,8 @@
+[
+ {"state":"KA","label":"Karnataka","service":"Property certificate verification","url":"https://directory.apisetu.gov.in/api-collection/bhoomojini","detail":"Documented certificate endpoint with property identifier and consent; UID appears in the documented request. Approved access and user consent required."},
+ {"state":"GJ","label":"Gujarat","service":"Property certificate","url":"https://directory.apisetu.gov.in/api-collection/gujaratlandrecords","detail":"DigiLocker document endpoint; publisher approval required."},
+ {"state":"MH","label":"Maharashtra","service":"Property certificate","url":"https://directory.apisetu.gov.in/api-collection/mahabhumi","detail":"Issuer requires prior payment for the property card. BhumiMap does not collect payments."},
+ {"state":"CG","label":"Chhattisgarh","service":"Property certificate","url":"https://directory.apisetu.gov.in/api-collection/cgrevenue","detail":"DigiLocker-listed document API. Not an authorized live connection."},
+ {"state":"AS","label":"Assam","service":"Record of rights, certified mutation order, Pahani","url":"https://directory.apisetu.gov.in/api-collection/edistrictas","detail":"DigiLocker document listing; publisher approval and consent required. No live test yet."},
+ {"state":"JH","label":"Jharkhand","service":"Copy of registered deed","url":"https://directory.apisetu.gov.in/api-collection/enibandhanjh","detail":"DigiLocker document listing; publisher approval and consent required."}
+]
